@@ -47,3 +47,37 @@ footer {
     text-align: center;
     padding: 25px;
 }
+
+
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin: 50px auto;
+}
+
+.product {
+    width: 220px;
+    padding: 20px;
+    background: white;
+    border: 1px solid #eee;
+}
+
+.product-image {
+    height: 180px;
+    background: #eee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #777;
+}
+
+.product h3 {
+    margin-top: 20px;
+}
+
+.product p {
+    font-weight: bold;
+}
+
